@@ -1,0 +1,2 @@
+Welcome to the Device-Modelling wiki!
+Worked on Schottky Collector Bipolar Charge Plasma Transistor (SC-BCPT) with Extended BOX using, Silvaco ATLAS Process and Device Simulation under Prof. P.N. Kondekar, IIITD&M Jabalpur. We incorporated Extended BOX in addition to the (SC-BCPT). Our results showcase the improvement in device performance as compared to its counterpart (SC-BCPT) in terms of gain, cut-off frequency and breakdown voltage.
